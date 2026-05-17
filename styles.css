@@ -1,0 +1,94 @@
+body{
+	padding: 5px 35px 5px 35px;
+	margin:5px 35px 5px 35px;
+	background-color:aliceblue
+
+}
+body {
+    padding: 5px 35px 5px 35px;
+    margin: 5px 35px 5px 35px;
+    background-color: rgb(191, 230, 230);
+}
+#box{
+	background-color: lightsalmon;
+	font-family: timesnewroman;
+	color: brown;
+	min-height: 100vh;
+	padding: 5px 35px 5px 35px;
+}
+#navbar{
+	background-color: lavender;
+}
+.NAVLINK{
+	color:black;
+	font-weight: bold;
+}
+.NAVLINK:hover{
+	color:red;
+	font-style: italic;
+}
+#top{
+	color: red;
+	text-align: center;
+}
+.subtitle{
+	color: darkgray;
+	font-style: italic;
+}
+#tt{
+	color:darkblue;
+}
+p{
+	color: brown !important;
+}
+
+.tt{
+	position: absolute;
+	top: 100px;
+	left: 500px;
+	width:300px;
+	height:300px;
+	display:inline-block;
+	border:10px solid darkgoldenrod;
+	overflow: scroll;
+}
+.table-box{
+	position: relative;
+	display: inline-block;
+	margin-right: 10px;
+	vertical-align: inline-block;
+}
+.dropdown{
+	position: relative;
+	display: inline-block;
+}
+.dropdown-menu{
+	display: none;
+	position: absolute;
+	top: 100%;
+	left:0;
+	background-color: whitesmoke;
+	white-space: nowrap;
+}
+.dropdown:hover .dropdown-menu{
+	display: block;
+}
+span{
+	text-decoration:underline;
+}
+.z{
+	position: relative;
+	z-index: 1;
+}
+.z3{
+	top: 1000px;
+	float: right;
+	margin-left: 30px;
+    width: 100px;
+    height: 100px;
+    clip-path: circle(50%);
+    shape-outside: circle(50%);
+}
+.pp{
+	clear: right;
+}
